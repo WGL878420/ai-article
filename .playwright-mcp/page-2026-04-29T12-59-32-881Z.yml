@@ -1,0 +1,179 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+      - generic [ref=e7]: AiArticle
+    - navigation [ref=e8]:
+      - generic [ref=e9]:
+        - paragraph [ref=e10]: 创作
+        - generic [ref=e11]:
+          - link "首页" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img [ref=e13]
+            - generic [ref=e18]: 首页
+          - link "热点广场" [ref=e19] [cursor=pointer]:
+            - /url: /hot
+            - img [ref=e20]
+            - generic [ref=e22]: 热点广场
+          - link "写作向导" [ref=e23] [cursor=pointer]:
+            - /url: /write
+            - img [ref=e24]
+            - generic [ref=e26]: 写作向导
+          - link "编辑器" [ref=e27] [cursor=pointer]:
+            - /url: /editor
+            - img [ref=e28]
+            - generic [ref=e31]: 编辑器
+      - generic [ref=e32]:
+        - paragraph [ref=e33]: 管理
+        - generic [ref=e34]:
+          - link "文章管理" [ref=e35] [cursor=pointer]:
+            - /url: /articles
+            - img [ref=e36]
+            - generic [ref=e38]: 文章管理
+          - link "模型管理" [ref=e39] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e40]
+            - generic [ref=e43]: 模型管理
+          - link "平台管理" [ref=e44] [cursor=pointer]:
+            - /url: /platforms
+            - img [ref=e45]
+            - generic [ref=e48]: 平台管理
+          - link "图片管理" [ref=e49] [cursor=pointer]:
+            - /url: /gallery
+            - img [ref=e50]
+            - generic [ref=e54]: 图片管理
+          - link "歌词管理" [ref=e55] [cursor=pointer]:
+            - /url: /lyrics
+            - img [ref=e56]
+            - generic [ref=e58]: 歌词管理
+          - link "音乐管理" [ref=e59] [cursor=pointer]:
+            - /url: /music
+            - img [ref=e60]
+            - generic [ref=e64]: 音乐管理
+      - generic [ref=e65]:
+        - paragraph [ref=e66]: 配置
+        - generic [ref=e67]:
+          - link "文章类型" [ref=e68] [cursor=pointer]:
+            - /url: /article-types
+            - img [ref=e69]
+            - generic [ref=e73]: 文章类型
+          - link "风格管理" [ref=e74] [cursor=pointer]:
+            - /url: /styles
+            - img [ref=e75]
+            - generic [ref=e81]: 风格管理
+          - link "Prompt" [ref=e82] [cursor=pointer]:
+            - /url: /prompts
+            - img [ref=e83]
+            - generic [ref=e85]: Prompt
+          - link "微信账号" [ref=e86] [cursor=pointer]:
+            - /url: /wechat-accounts
+            - img [ref=e87]
+            - generic [ref=e90]: 微信账号
+          - link "统计看板" [ref=e91] [cursor=pointer]:
+            - /url: /stats
+            - img [ref=e92]
+            - generic [ref=e94]: 统计看板
+    - generic [ref=e96]:
+      - generic "扩展未安装" [ref=e97]:
+        - img [ref=e98]
+      - button "切换暗色模式" [ref=e101]:
+        - img [ref=e102]
+      - generic [ref=e108]:
+        - button "indigo" [ref=e109]
+        - button "blue" [ref=e110]
+        - button "teal" [ref=e111]
+        - button "emerald" [ref=e112]
+        - button "rose" [ref=e113]
+        - button "violet" [ref=e114]
+  - generic [ref=e115]:
+    - generic [ref=e116]:
+      - img [ref=e117]
+      - generic [ref=e119]:
+        - text: 发布功能需要安装 Chrome 扩展。前往
+        - code [ref=e120]: chrome://extensions
+        - text: → 开启「开发者模式」→ 「加载已解压的扩展程序」→ 选择
+        - code [ref=e121]: chrome-extension/dist/
+        - text: 目录
+    - main [ref=e122]:
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e127]:
+            - button "1 选题" [ref=e128]:
+              - generic [ref=e129]: "1"
+              - generic [ref=e130]: 选题
+            - button "2 大纲" [ref=e132]:
+              - generic [ref=e133]: "2"
+              - generic [ref=e134]: 大纲
+            - button "3 写作" [ref=e136]:
+              - generic [ref=e137]: "3"
+              - generic [ref=e138]: 写作
+            - button "4 完成" [ref=e140]:
+              - generic [ref=e141]: "4"
+              - generic [ref=e142]: 完成
+          - generic [ref=e143]:
+            - heading "开始创作" [level=2] [ref=e144]
+            - paragraph [ref=e145]: 选择模型，输入主题
+        - generic [ref=e147]:
+          - heading "开始创作" [level=2] [ref=e148]
+          - paragraph [ref=e149]: 选择模型，输入主题，开始 AI 写作
+          - generic [ref=e150]:
+            - generic [ref=e151]:
+              - generic [ref=e152]:
+                - img [ref=e153]
+                - generic [ref=e156]: AI 写作模型
+              - generic [ref=e157]:
+                - generic [ref=e158]: 未配置模型
+                - button "去配置 →" [ref=e159]
+              - paragraph [ref=e160]: 用于大纲生成和文章写作
+            - generic [ref=e161]:
+              - generic [ref=e162]:
+                - img [ref=e163]
+                - generic [ref=e167]: 配图模型 (可选)
+              - text: 暂无图片模型
+              - paragraph [ref=e168]: AI 配图生成（MiniMax / DALL-E / Stability）
+          - generic [ref=e169]:
+            - textbox "输入文章主题或标题..." [ref=e171]
+            - combobox [ref=e172]:
+              - option "文章类型" [selected]
+              - option "📚 教程类"
+              - option "🔍 评测类"
+              - option "📰 资讯类"
+              - option "💡 观点类"
+              - option "🔬 科普类"
+            - button "开始" [disabled] [ref=e173]:
+              - text: 开始
+              - img [ref=e174]
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - img [ref=e178]
+              - text: 实时热搜
+            - generic [ref=e180]:
+              - button "综合" [ref=e181]
+              - button "微博" [ref=e182]
+              - button "知乎" [ref=e183]
+              - button "百度" [ref=e184]
+              - button "头条" [ref=e185]
+              - button "刷新" [ref=e186]:
+                - img [ref=e187]
+          - generic [ref=e192]:
+            - button "AI 编程工具全面崛起 微博" [ref=e193]:
+              - generic [ref=e194]: AI 编程工具全面崛起
+              - generic [ref=e195]: 微博
+            - button "大模型降价潮来了 知乎" [ref=e196]:
+              - generic [ref=e197]: 大模型降价潮来了
+              - generic [ref=e198]: 知乎
+            - button "量子计算新突破 百度" [ref=e199]:
+              - generic [ref=e200]: 量子计算新突破
+              - generic [ref=e201]: 百度
+            - button "智能体 Agent 最新进展 头条" [ref=e202]:
+              - generic [ref=e203]: 智能体 Agent 最新进展
+              - generic [ref=e204]: 头条
+            - button "Apple 发布 AI 新功能 微博" [ref=e205]:
+              - generic [ref=e206]: Apple 发布 AI 新功能
+              - generic [ref=e207]: 微博
+            - button "特斯拉 FSD 进入中国 知乎" [ref=e208]:
+              - generic [ref=e209]: 特斯拉 FSD 进入中国
+              - generic [ref=e210]: 知乎
+        - generic [ref=e211]:
+          - generic [ref=e212]: 步骤 1 / 4
+          - button "下一步" [disabled] [ref=e214]

@@ -1,0 +1,14 @@
+---
+description: 禁止使用子代理（subagent）执行任务
+alwaysApply: true
+---
+
+# 禁止使用子代理
+
+**所有工作必须由主 Agent 直接完成，严禁使用 Task tool 创建子代理（subagent）。**
+
+具体要求：
+- 不得使用 `Task` 工具分派任何类型的子代理（generalPurpose、explore、shell、browser-use 等所有类型）
+- 代码修改、文件搜索、代码阅读、调试、测试等所有操作必须由主 Agent 直接用 Read/Write/Shell/Grep/Glob 等工具完成
+- 需要并行搜索时，使用多个 Grep/Glob 调用，而非创建 explore 子代理
+- 需要浏览器测试时，直接使用 Shell 工具运行 curl 或 playwright 命令，而非创建 browser-use 子代理

@@ -1,0 +1,169 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+      - generic [ref=e7]: AiArticle
+    - navigation [ref=e8]:
+      - generic [ref=e9]:
+        - paragraph [ref=e10]: 创作
+        - generic [ref=e11]:
+          - link "首页" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img [ref=e13]
+            - generic [ref=e18]: 首页
+          - link "热点广场" [ref=e19] [cursor=pointer]:
+            - /url: /hot
+            - img [ref=e20]
+            - generic [ref=e22]: 热点广场
+          - link "写作向导" [ref=e23] [cursor=pointer]:
+            - /url: /write
+            - img [ref=e24]
+            - generic [ref=e26]: 写作向导
+          - link "编辑器" [ref=e27] [cursor=pointer]:
+            - /url: /editor
+            - img [ref=e28]
+            - generic [ref=e31]: 编辑器
+      - generic [ref=e32]:
+        - paragraph [ref=e33]: 管理
+        - generic [ref=e34]:
+          - link "文章管理" [ref=e35] [cursor=pointer]:
+            - /url: /articles
+            - img [ref=e36]
+            - generic [ref=e38]: 文章管理
+          - link "模型管理" [ref=e39] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e40]
+            - generic [ref=e43]: 模型管理
+          - link "平台管理" [ref=e44] [cursor=pointer]:
+            - /url: /platforms
+            - img [ref=e45]
+            - generic [ref=e48]: 平台管理
+          - link "图片管理" [ref=e49] [cursor=pointer]:
+            - /url: /gallery
+            - img [ref=e50]
+            - generic [ref=e54]: 图片管理
+          - link "歌词管理" [ref=e55] [cursor=pointer]:
+            - /url: /lyrics
+            - img [ref=e56]
+            - generic [ref=e58]: 歌词管理
+          - link "音乐管理" [ref=e59] [cursor=pointer]:
+            - /url: /music
+            - img [ref=e60]
+            - generic [ref=e64]: 音乐管理
+      - generic [ref=e65]:
+        - paragraph [ref=e66]: 配置
+        - generic [ref=e67]:
+          - link "文章类型" [ref=e68] [cursor=pointer]:
+            - /url: /article-types
+            - img [ref=e69]
+            - generic [ref=e73]: 文章类型
+          - link "风格管理" [ref=e74] [cursor=pointer]:
+            - /url: /styles
+            - img [ref=e75]
+            - generic [ref=e81]: 风格管理
+          - link "Prompt" [ref=e82] [cursor=pointer]:
+            - /url: /prompts
+            - img [ref=e83]
+            - generic [ref=e85]: Prompt
+          - link "微信账号" [ref=e86] [cursor=pointer]:
+            - /url: /wechat-accounts
+            - img [ref=e87]
+            - generic [ref=e90]: 微信账号
+          - link "统计看板" [ref=e91] [cursor=pointer]:
+            - /url: /stats
+            - img [ref=e92]
+            - generic [ref=e94]: 统计看板
+    - generic [ref=e96]:
+      - generic "扩展未安装" [ref=e97]:
+        - img [ref=e98]
+      - button "切换暗色模式" [ref=e101]:
+        - img [ref=e102]
+      - generic [ref=e108]:
+        - button "indigo" [ref=e109] [cursor=pointer]
+        - button "blue" [ref=e110] [cursor=pointer]
+        - button "teal" [ref=e111] [cursor=pointer]
+        - button "emerald" [ref=e112] [cursor=pointer]
+        - button "rose" [ref=e113] [cursor=pointer]
+        - button "violet" [ref=e114] [cursor=pointer]
+  - generic [ref=e115]:
+    - generic [ref=e116]:
+      - img [ref=e117]
+      - generic [ref=e119]:
+        - text: 发布功能需要安装 Chrome 扩展。前往
+        - code [ref=e120]: chrome://extensions
+        - text: → 开启「开发者模式」→ 「加载已解压的扩展程序」→ 选择
+        - code [ref=e121]: chrome-extension/dist/
+        - text: 目录
+    - main [ref=e122]:
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e130]:
+            - img [ref=e132]
+            - heading "AI 智能写作" [level=2] [ref=e135]
+            - paragraph [ref=e136]: 从热点发现到文章发布，一条流水线走完
+            - button "开始写作 →" [ref=e137]:
+              - text: 开始写作
+              - generic [ref=e138]: →
+          - generic [ref=e139]:
+            - button [ref=e140]
+            - button [ref=e141]
+            - button [ref=e142]
+          - button "重新生成" [ref=e143]:
+            - img [ref=e144]
+            - text: 重新生成
+        - generic [ref=e148]:
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: 总文章数
+            - paragraph [ref=e151]: "11"
+          - generic [ref=e152]:
+            - paragraph [ref=e153]: 今日生成
+            - paragraph [ref=e154]: "0"
+          - generic [ref=e155]:
+            - paragraph [ref=e156]: 发布成功率
+            - paragraph [ref=e157]: 0%
+          - generic [ref=e158]:
+            - button "AI 智能写作" [ref=e159]:
+              - img [ref=e160]
+              - text: AI 智能写作
+            - button "文章编辑器" [ref=e162]:
+              - img [ref=e163]
+              - text: 文章编辑器
+            - button "热点广场" [ref=e166]:
+              - img [ref=e167]
+              - text: 热点广场
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - heading "最近文章" [level=2] [ref=e171]
+            - link "查看全部 →" [ref=e172] [cursor=pointer]:
+              - /url: /articles
+          - generic [ref=e173]:
+            - link "Rookie道歉 2026年4月28日 草稿" [ref=e174] [cursor=pointer]:
+              - /url: /articles/11
+              - generic [ref=e175]:
+                - paragraph [ref=e176]: Rookie道歉
+                - paragraph [ref=e177]: 2026年4月28日
+              - generic [ref=e178]: 草稿
+            - link "五一全社会流动预计超15亿人次 2026年4月28日 草稿" [ref=e179] [cursor=pointer]:
+              - /url: /articles/10
+              - generic [ref=e180]:
+                - paragraph [ref=e181]: 五一全社会流动预计超15亿人次
+                - paragraph [ref=e182]: 2026年4月28日
+              - generic [ref=e183]: 草稿
+            - link "AGI 离我们还有多远？ 2026年4月28日 草稿" [ref=e184] [cursor=pointer]:
+              - /url: /articles/9
+              - generic [ref=e185]:
+                - paragraph [ref=e186]: AGI 离我们还有多远？
+                - paragraph [ref=e187]: 2026年4月28日
+              - generic [ref=e188]: 草稿
+            - link "“药王”药明康德封单超8亿 2026年4月28日 草稿" [ref=e189] [cursor=pointer]:
+              - /url: /articles/8
+              - generic [ref=e190]:
+                - paragraph [ref=e191]: “药王”药明康德封单超8亿
+                - paragraph [ref=e192]: 2026年4月28日
+              - generic [ref=e193]: 草稿
+            - link "72岁“老虎”洪礼和贪9220万获刑20年 2026年4月28日 草稿" [ref=e194] [cursor=pointer]:
+              - /url: /articles/7
+              - generic [ref=e195]:
+                - paragraph [ref=e196]: 72岁“老虎”洪礼和贪9220万获刑20年
+                - paragraph [ref=e197]: 2026年4月28日
+              - generic [ref=e198]: 草稿

@@ -1,0 +1,71 @@
+# Repo Map
+
+## Start Here
+- `README.md` – Understand the project’s purpose, feature list, tech stack, and supported platforms.
+- `package.json` (root) – Learn the Electron build pipeline, scripts, and electron-builder packaging config.
+- `backend/package.json` – See the Koa 2 backend dependencies and the main entry point (`dist/index.js`).
+- `frontend/package.json` – Review the Vue 3 frontend dependencies (Tiptap, Pinia, Yjs, etc.).
+- `frontend/vite.config.ts` – See the dev server proxy rules that route `/api`, `/uploads`, and `/collaboration` to the backend, plus the `@` alias.
+- `src/main/index.ts` – The Electron main process entry: window creation, IPC registration, and backend process spawning (as described in the project structure).
+
+## Main Flow
+1. Electron launches → main process `src/main/index.ts` starts, creates the application window.
+2. Main process spawns the Koa backend as a child process via `src/main/backend-process.ts` (the compiled backend `backend/dist/index.js`).
+3. The window loads the Vue 3 frontend (from Vite dev server in dev mode, or from the built `backend/public` static files in production).
+4. Renderer communicates with the backend over HTTP on `/api` endpoints (proxied by Vite in dev; same-origin in prod). Real-time collaboration uses WebSocket on `/collaboration`.
+5. For platform login, the renderer sends IPC calls; `src/main/auth-manager.ts` opens a WebView with a unique partition for cookie isolation.
+6. Article publishing is orchestrated by `src/main/publish-engine.ts`, which delegates to platform-specific adapters (`src/main/adapters/`).
+7. The license system (`src/main/license/`) gates features and verifies the application at startup via the main process.
+
+## Important Files
+
+### Electron Main Process
+- `src/main/index.ts` – Application lifecycle, BrowserWindow creation, IPC handler registration.
+- `src/main/backend-process.ts` – Manages the backend child process: spawn, health, restart.
+- `src/main/auth-manager.ts` – WebView-based authentication for 32 content platforms with per-account partition isolation.
+- `src/main/publish-engine.ts` – Multi-platform article publishing orchestrator.
+- `src/main/adapters/` – Platform-specific publishing logic (WeChat, Zhihu, CSDN, etc.).
+- `src/main/license/` – Hardware-fingerprint-bound license verification and feature gating.
+
+### Backend (Koa 2 + Sequelize)
+- `backend/src/index.ts` – Koa app creation, middleware stack, route registration.
+- `backend/src/config/database.ts` – Sequelize configuration connecting to SQLite at `~/.aiarticle/data.db`.
+- `backend/src/models/` – Sequelize models (20+ tables: articles, accounts, platforms, prompts, media, etc.).
+- `backend/src/routes/` – REST API route modules (AI, articles, auth, hot topics, platforms, styles, etc.).
+- `backend/src/services/` – Business logic: AI calls, WeChat formatting, hot topic scraping, sensitive word filtering.
+
+### Frontend (Vue 3 + Vite)
+- `frontend/src/router/` – Vue Router definitions mapping all views.
+- `frontend/src/stores/` – Pinia stores for wizard state, articles, user settings, etc.
+- `frontend/src/views/` – Page components: WriteWizard, Dashboard, ArticleList, PlatformManage, etc.
+- `frontend/src/components/wizard/` – The 8-step AI writing wizard (S01–S08).
+- `frontend/src/components/layout/` – App shell: Sidebar, NavBar, ThemePicker.
+
+### Build & Configuration
+- `electron.vite.config.ts` – electron-vite build configuration for main, preload, and renderer bundles.
+- `backend/.env` – Environment variables: PORT, DB_STORAGE, OPENAI_API_KEY.
+- `backend/tsconfig.json` – Backend TypeScript settings (CommonJS modules, ES2022 target).
+- `frontend/tsconfig.json` – Frontend TypeScript project references.
+
+## Architecture
+- **Three-tier desktop app**: Electron main process (Node.js) for native windows, WebView auth, and publishing; **Koa backend** (separate child process) for API + static file serving; **Vue 3 frontend** in the renderer consuming backend APIs.
+- **Data layer**: SQLite database accessed by the backend via Sequelize ORM; models cover articles, accounts, media, prompts, styles, and more.
+- **Auth isolation**: Each platform account uses a unique Electron WebView `partition` to keep cookies separate, enabling multiple simultaneous logins.
+- **Communication**: Renderer ↔ main process via IPC (exposed through `src/preload/`) for auth, publishing, and license operations; renderer ↔ backend via HTTP/WebSocket for data and real-time collaboration (Yjs + y-websocket).
+- **Production bundle**: Electron app packages built backend (`backend/dist`), backend `node_modules`, frontend static assets (`backend/public`), and license file; the Koa server serves the SPA and API from the same origin.
+
+## Ignore First
+- `node_modules/` – Dependencies; restored by `npm install`.
+- `out/` – Electron-vite build output directory.
+- `backend/dist/` – Backend TypeScript compilation artifacts.
+- `backend/public/assets/` – Frontend build assets (JS/CSS/fonts), generated by Vite.
+- `.playwright-mcp/` – Playwright test logs and page snapshots; not part of the application.
+- `.superpowers/` – External tool state (brainstorming server); not part of the application.
+
+## Open Questions
+- The exact IPC channel signatures and the preload API surface are not available — examine `src/preload/` to map the bridge.
+- Full list of Sequelize models, their associations, and migration scripts need to be inspected in `backend/src/models/` and `backend/src/config/migrate.ts`.
+- Platform adapter interfaces and their differing implementations live in `src/main/adapters/` (not provided).
+- License verification details (RSA key usage, hardware fingerprint logic) are in `src/main/license/`.
+- How the 8-step wizard persists state across steps (likely Pinia + backend API) requires exploring the wizard stores and components.
+- The WebSocket collaboration setup (Yjs provider initialization, Hocuspocus server usage) should be studied in `backend/src/index.ts` and relevant frontend components.

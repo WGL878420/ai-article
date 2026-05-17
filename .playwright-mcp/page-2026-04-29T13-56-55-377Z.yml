@@ -1,0 +1,253 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+    - navigation [ref=e7]:
+      - generic [ref=e8]:
+        - paragraph [ref=e9]: 创作
+        - generic [ref=e10]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: /
+            - img [ref=e12]
+          - link [ref=e17] [cursor=pointer]:
+            - /url: /hot
+            - img [ref=e18]
+          - link [ref=e20] [cursor=pointer]:
+            - /url: /write
+            - img [ref=e21]
+          - link [ref=e23] [cursor=pointer]:
+            - /url: /editor
+            - img [ref=e24]
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: 管理
+        - generic [ref=e29]:
+          - link [ref=e30] [cursor=pointer]:
+            - /url: /articles
+            - img [ref=e31]
+          - link [ref=e33] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e34]
+          - link [ref=e37] [cursor=pointer]:
+            - /url: /platforms
+            - img [ref=e38]
+          - link [ref=e41] [cursor=pointer]:
+            - /url: /gallery
+            - img [ref=e42]
+          - link [ref=e46] [cursor=pointer]:
+            - /url: /lyrics
+            - img [ref=e47]
+          - link [ref=e49] [cursor=pointer]:
+            - /url: /music
+            - img [ref=e50]
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: 配置
+        - generic [ref=e56]:
+          - link [ref=e57] [cursor=pointer]:
+            - /url: /article-types
+            - img [ref=e58]
+          - link [ref=e62] [cursor=pointer]:
+            - /url: /styles
+            - img [ref=e63]
+          - link [ref=e69] [cursor=pointer]:
+            - /url: /prompts
+            - img [ref=e70]
+          - link [ref=e72] [cursor=pointer]:
+            - /url: /wechat-accounts
+            - img [ref=e73]
+          - link [ref=e76] [cursor=pointer]:
+            - /url: /stats
+            - img [ref=e77]
+    - generic [ref=e80]:
+      - generic "扩展未安装" [ref=e81]:
+        - img [ref=e82]
+      - button "切换暗色模式" [ref=e85]:
+        - img [ref=e86]
+      - generic [ref=e92]:
+        - button "indigo" [ref=e93]
+        - button "blue" [ref=e94]
+        - button "teal" [ref=e95]
+        - button "emerald" [ref=e96]
+        - button "rose" [ref=e97]
+        - button "violet" [ref=e98]
+  - generic [ref=e99]:
+    - generic [ref=e100]:
+      - img [ref=e101]
+      - generic [ref=e103]:
+        - text: 发布功能需要安装 Chrome 扩展。前往
+        - code [ref=e104]: chrome://extensions
+        - text: → 开启「开发者模式」→ 「加载已解压的扩展程序」→ 选择
+        - code [ref=e105]: chrome-extension/dist/
+        - text: 目录
+    - main [ref=e106]:
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - img [ref=e111]
+            - heading "文章管理" [level=1] [ref=e113]
+            - generic [ref=e114]: 11 篇
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - button "卡片" [ref=e117] [cursor=pointer]
+              - button "列表" [ref=e118] [cursor=pointer]
+            - button "新建文章" [ref=e119]:
+              - img [ref=e120]
+              - text: 新建文章
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - img [ref=e124]
+              - generic [ref=e127]: 全部
+            - paragraph [ref=e128]: "11"
+          - generic [ref=e129]:
+            - generic [ref=e132]: 草稿
+            - paragraph [ref=e133]: "11"
+          - generic [ref=e134]:
+            - generic [ref=e137]: 已发布
+            - paragraph [ref=e138]: "0"
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - img [ref=e141]
+              - generic [ref=e143]: 总 Token
+            - paragraph [ref=e144]: "0"
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - img [ref=e147]
+            - textbox "搜索文章标题..." [ref=e150]
+          - combobox [ref=e151]:
+            - option "全部状态" [selected]
+            - option "草稿"
+            - option "已发布"
+            - option "失败"
+        - generic [ref=e152]:
+          - generic [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]:
+              - heading "Rookie道歉" [level=3] [ref=e155]
+              - generic [ref=e156]:
+                - generic [ref=e157]: 草稿
+                - button "删除" [ref=e159]
+            - paragraph [ref=e160]: 好的，以下是根据您提供的大纲撰写的文章正文： 一声“对不起”之后：深度复盘Rookie道歉事件与电竞舆论场的集体症结 一、引言为文章"Rookie道歉"的章节"一、引言"生成配图https://hailu
+            - generic [ref=e161]:
+              - generic [ref=e163]:
+                - img [ref=e164]
+                - text: 6,862 字
+              - generic [ref=e167]: 4月28日 23:02
+          - generic [ref=e168] [cursor=pointer]:
+            - generic [ref=e169]:
+              - heading "五一全社会流动预计超15亿人次" [level=3] [ref=e170]
+              - generic [ref=e171]:
+                - generic [ref=e172]: 草稿
+                - button "删除" [ref=e174]
+            - paragraph [ref=e175]: 一、引言：流动奇迹的数字注解如果我告诉你，即将到来的“五一”假期，全中国要有超过15亿人次在960万平方公里的土地上大规模挪移，你可能没什么概念——毕竟“亿”这个单位在咱这儿，有时候是人口数量，有时候是快递包裹，有时候是直播间三
+            - generic [ref=e176]:
+              - generic [ref=e178]:
+                - img [ref=e179]
+                - text: 4,263 字
+              - generic [ref=e182]: 4月28日 22:39
+          - generic [ref=e183] [cursor=pointer]:
+            - generic [ref=e184]:
+              - heading "AGI 离我们还有多远？" [level=3] [ref=e185]
+              - generic [ref=e186]:
+                - generic [ref=e187]: 草稿
+                - button "删除" [ref=e189]
+            - paragraph [ref=e190]: AGI 离我们还有多远？ 一、引言：一个时代的终极追问为文章"AGI 离我们还有多远？"的章节"一、引言：一个时代的终极追问"生成配图https://hailuoimagealgengdata.osscnw
+            - generic [ref=e191]:
+              - generic [ref=e193]:
+                - img [ref=e194]
+                - text: 8,519 字
+              - generic [ref=e197]: 4月28日 22:29
+          - generic [ref=e198] [cursor=pointer]:
+            - generic [ref=e199]:
+              - heading "“药王”药明康德封单超8亿" [level=3] [ref=e200]
+              - generic [ref=e201]:
+                - generic [ref=e202]: 草稿
+                - button "删除" [ref=e204]
+            - paragraph [ref=e205]: “药王”药明康德封单超8亿：现象、成因与市场影响深度解析2024年X月X日，A股市场迎来了一则重磅消息——医药外包服务（CRO/CDMO）龙头药明康德（股票代码：603259/02359）盘中出现巨额封单，单日封单金额一度突破8
+            - generic [ref=e206]:
+              - generic [ref=e208]:
+                - img [ref=e209]
+                - text: 8,872 字
+              - generic [ref=e212]: 4月28日 21:48
+          - generic [ref=e213] [cursor=pointer]:
+            - generic [ref=e214]:
+              - heading "72岁“老虎”洪礼和贪9220万获刑20年" [level=3] [ref=e215]
+              - generic [ref=e216]:
+                - generic [ref=e217]: 草稿
+                - button "删除" [ref=e219]
+            - paragraph [ref=e220]: 暂无内容预览...
+            - generic [ref=e221]:
+              - generic [ref=e223]:
+                - img [ref=e224]
+                - text: 0 字
+              - generic [ref=e227]: 4月28日 17:41
+          - generic [ref=e228] [cursor=pointer]:
+            - generic [ref=e229]:
+              - heading "4000万粉丝网红白冰偷税被罚1891万" [level=3] [ref=e230]
+              - generic [ref=e231]:
+                - generic [ref=e232]: 草稿
+                - button "删除" [ref=e234]
+            - paragraph [ref=e235]: 网红白冰偷税被罚事件深度剖析 一、事件暴雷：从顶流网红到违法典型为文章"4000万粉丝网红白冰偷税被罚1891万"的章节"一、事件暴雷：从顶流网红到违法典型"生成配图https://hailuoimagealge
+            - generic [ref=e236]:
+              - generic [ref=e238]:
+                - img [ref=e239]
+                - text: 7,443 字
+              - generic [ref=e242]: 4月28日 15:52
+          - generic [ref=e243] [cursor=pointer]:
+            - generic [ref=e244]:
+              - heading "4000万粉丝网红白冰偷税被罚1891万" [level=3] [ref=e245]
+              - generic [ref=e246]:
+                - generic [ref=e247]: 草稿
+                - button "删除" [ref=e249]
+            - paragraph [ref=e250]: 网红白冰偷税被罚事件深度剖析 一、事件暴雷：从顶流网红到违法典型 1.1 突发通报引爆舆论一则来自国家税务总局的官方通报，将拥有4000万粉丝的超级网红白冰推至舆论的风口浪尖。官方通报显示，经税务部门稽查，白冰在特
+            - generic [ref=e251]:
+              - generic [ref=e253]:
+                - img [ref=e254]
+                - text: 5,816 字
+              - generic [ref=e257]: 4月28日 15:43
+          - generic [ref=e258] [cursor=pointer]:
+            - generic [ref=e259]:
+              - heading "4000万粉丝网红白冰偷税被罚1891万" [level=3] [ref=e260]
+              - generic [ref=e261]:
+                - generic [ref=e262]: 草稿
+                - button "删除" [ref=e264]
+            - paragraph [ref=e265]: 网红白冰偷税被罚事件深度剖析 一、事件暴雷：从顶流网红到违法典型 1.1 突发通报引爆舆论一则来自国家税务总局的官方通报，将拥有4000万粉丝的超级网红白冰推至舆论的风口浪尖。官方通报显示，经税务部门稽查，白冰在特
+            - generic [ref=e266]:
+              - generic [ref=e268]:
+                - img [ref=e269]
+                - text: 5,816 字
+              - generic [ref=e272]: 4月28日 15:27
+          - generic [ref=e273] [cursor=pointer]:
+            - generic [ref=e274]:
+              - heading "中消协发布“五一”消费提示" [level=3] [ref=e275]
+              - generic [ref=e276]:
+                - generic [ref=e277]: 草稿
+                - button "删除" [ref=e279]
+            - paragraph [ref=e280]: 中消协发布“五一”消费提示 一、引言：护航“五一”黄金周，中消协发声随着国内消费市场持续回暖，即将到来的“五一”假期将迎来出行、购物、餐饮等需求的集中释放。然而，消费高峰也往往伴随着各类陷阱与风险的增加。为了让广大消费者度过一
+            - generic [ref=e281]:
+              - generic [ref=e283]:
+                - img [ref=e284]
+                - text: 2,699 字
+              - generic [ref=e287]: 4月28日 13:00
+          - generic [ref=e288] [cursor=pointer]:
+            - generic [ref=e289]:
+              - heading "乘客买到高铁08车01C座 上车却懵了" [level=3] [ref=e290]
+              - generic [ref=e291]:
+                - generic [ref=e292]: 草稿
+                - button "删除" [ref=e294]
+            - paragraph [ref=e295]: 乘客买到高铁08车01C座 上车却懵了 一、开篇：一张令人困惑的高铁票 1.1 引子：购票成功的喜悦与上车瞬间的错愕张先生带着些许庆幸点下了手机屏幕上的“确认支付”。他想周末回一趟老家，车票本就紧俏，居然还能在12
+            - generic [ref=e296]:
+              - generic [ref=e298]:
+                - img [ref=e299]
+                - text: 4,568 字
+              - generic [ref=e302]: 4月27日 23:49
+          - generic [ref=e303] [cursor=pointer]:
+            - generic [ref=e304]:
+              - heading "中消协发布“五一”消费提示" [level=3] [ref=e305]
+              - generic [ref=e306]:
+                - generic [ref=e307]: 草稿
+                - button "删除" [ref=e309]
+            - paragraph [ref=e310]: 中消协发布“五一”消费提示 一、引言：护航“五一”黄金周，中消协发声随着国内消费市场持续回暖，即将到来的“五一”假期将迎来出行、购物、餐饮等需求的集中释放。然而，消费高峰也往往伴随着各类陷阱与风险的增加。为了让广大消费者度过一
+            - generic [ref=e311]:
+              - generic [ref=e313]:
+                - img [ref=e314]
+                - text: 2,699 字
+              - generic [ref=e317]: 4月27日 23:43

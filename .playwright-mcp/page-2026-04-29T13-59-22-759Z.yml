@@ -1,0 +1,359 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+      - generic [ref=e7]: AiArticle
+    - navigation [ref=e8]:
+      - generic [ref=e9]:
+        - paragraph [ref=e10]: 创作
+        - generic [ref=e11]:
+          - link "首页" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img [ref=e13]
+            - generic [ref=e18]: 首页
+          - link "热点广场" [ref=e19] [cursor=pointer]:
+            - /url: /hot
+            - img [ref=e20]
+            - generic [ref=e22]: 热点广场
+          - link "写作向导" [ref=e23] [cursor=pointer]:
+            - /url: /write
+            - img [ref=e24]
+            - generic [ref=e26]: 写作向导
+          - link "编辑器" [ref=e27] [cursor=pointer]:
+            - /url: /editor
+            - img [ref=e28]
+            - generic [ref=e31]: 编辑器
+      - generic [ref=e32]:
+        - paragraph [ref=e33]: 管理
+        - generic [ref=e34]:
+          - link "文章管理" [ref=e35] [cursor=pointer]:
+            - /url: /articles
+            - img [ref=e36]
+            - generic [ref=e38]: 文章管理
+          - link "模型管理" [ref=e39] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e40]
+            - generic [ref=e43]: 模型管理
+          - link "平台管理" [ref=e44] [cursor=pointer]:
+            - /url: /platforms
+            - img [ref=e45]
+            - generic [ref=e48]: 平台管理
+          - link "图片管理" [ref=e49] [cursor=pointer]:
+            - /url: /gallery
+            - img [ref=e50]
+            - generic [ref=e54]: 图片管理
+          - link "歌词管理" [ref=e55] [cursor=pointer]:
+            - /url: /lyrics
+            - img [ref=e56]
+            - generic [ref=e58]: 歌词管理
+          - link "音乐管理" [ref=e59] [cursor=pointer]:
+            - /url: /music
+            - img [ref=e60]
+            - generic [ref=e64]: 音乐管理
+      - generic [ref=e65]:
+        - paragraph [ref=e66]: 配置
+        - generic [ref=e67]:
+          - link "文章类型" [ref=e68] [cursor=pointer]:
+            - /url: /article-types
+            - img [ref=e69]
+            - generic [ref=e73]: 文章类型
+          - link "风格管理" [ref=e74] [cursor=pointer]:
+            - /url: /styles
+            - img [ref=e75]
+            - generic [ref=e81]: 风格管理
+          - link "Prompt" [ref=e82] [cursor=pointer]:
+            - /url: /prompts
+            - img [ref=e83]
+            - generic [ref=e85]: Prompt
+          - link "微信账号" [ref=e86] [cursor=pointer]:
+            - /url: /wechat-accounts
+            - img [ref=e87]
+            - generic [ref=e90]: 微信账号
+          - link "统计看板" [ref=e91] [cursor=pointer]:
+            - /url: /stats
+            - img [ref=e92]
+            - generic [ref=e94]: 统计看板
+    - generic [ref=e96]:
+      - generic "扩展未安装" [ref=e97]:
+        - img [ref=e98]
+      - button "切换暗色模式" [ref=e101]:
+        - img [ref=e102]
+      - generic [ref=e108]:
+        - button "indigo" [ref=e109]
+        - button "blue" [ref=e110]
+        - button "teal" [ref=e111]
+        - button "emerald" [ref=e112]
+        - button "rose" [ref=e113]
+        - button "violet" [ref=e114]
+  - generic [ref=e115]:
+    - generic [ref=e116]:
+      - img [ref=e117]
+      - generic [ref=e119]:
+        - text: 发布功能需要安装 Chrome 扩展。前往
+        - code [ref=e120]: chrome://extensions
+        - text: → 开启「开发者模式」→ 「加载已解压的扩展程序」→ 选择
+        - code [ref=e121]: chrome-extension/dist/
+        - text: 目录
+    - main [ref=e122]:
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img [ref=e127]
+            - heading "热点广场" [level=1] [ref=e129]
+          - generic [ref=e130]:
+            - generic [ref=e131]: "自动刷新: 30s"
+            - button "暂停" [ref=e132]
+            - button "立即刷新" [ref=e133]
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - button "全部" [ref=e136] [cursor=pointer]
+            - button "微博" [ref=e137] [cursor=pointer]
+            - button "百度" [ref=e138] [cursor=pointer]
+            - button "头条" [ref=e139] [cursor=pointer]
+            - button "B站" [ref=e140] [cursor=pointer]
+            - button "掘金" [ref=e141] [cursor=pointer]
+            - button "CSDN" [ref=e142] [cursor=pointer]
+            - button "知乎" [ref=e143] [cursor=pointer]
+          - textbox "搜索热点..." [ref=e144]
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - generic [ref=e147]: "1"
+            - generic [ref=e148]:
+              - paragraph [ref=e149]: 格力是否要成“烟蒂股”
+              - generic [ref=e150]:
+                - generic [ref=e151]: 头条
+                - generic [ref=e152]: undefined 热度
+            - button "开始写作" [ref=e153]
+          - generic [ref=e154]:
+            - generic [ref=e155]: "2"
+            - generic [ref=e156]:
+              - paragraph [ref=e157]: 王毅：不能任由谁拳头硬谁说了算
+              - generic [ref=e158]:
+                - generic [ref=e159]: 头条
+                - generic [ref=e160]: undefined 热度
+            - button "开始写作" [ref=e161]
+          - generic [ref=e162]:
+            - generic [ref=e163]: "3"
+            - generic [ref=e164]:
+              - paragraph [ref=e165]: 致敬每一双创造美好的劳动之手
+              - generic [ref=e166]:
+                - generic [ref=e167]: 头条
+                - generic [ref=e168]: undefined 热度
+            - button "开始写作" [ref=e169]
+          - generic [ref=e170]:
+            - generic [ref=e171]: "4"
+            - generic [ref=e172]:
+              - paragraph [ref=e173]: 学者：阿联酋退出OPEC等是瞄准沙特
+              - generic [ref=e174]:
+                - generic [ref=e175]: 头条
+                - generic [ref=e176]: undefined 热度
+            - button "开始写作" [ref=e177]
+          - generic [ref=e178]:
+            - generic [ref=e179]: "5"
+            - generic [ref=e180]:
+              - paragraph [ref=e181]: 中央政治局举行第二十五次集体学习
+              - generic [ref=e182]:
+                - generic [ref=e183]: 百度
+                - generic [ref=e184]: undefined 热度
+            - button "开始写作" [ref=e185]
+          - generic [ref=e186]:
+            - generic [ref=e187]: "6"
+            - generic [ref=e188]:
+              - paragraph [ref=e189]: 中方：要求日方还中国人民以净土
+              - generic [ref=e190]:
+                - generic [ref=e191]: 百度
+                - generic [ref=e192]: undefined 热度
+            - button "开始写作" [ref=e193]
+          - generic [ref=e194]:
+            - generic [ref=e195]: "7"
+            - generic [ref=e196]:
+              - paragraph [ref=e197]: 缅北电诈分子找到新据点
+              - generic [ref=e198]:
+                - generic [ref=e199]: 百度
+                - generic [ref=e200]: undefined 热度
+            - button "开始写作" [ref=e201]
+          - generic [ref=e202]:
+            - generic [ref=e203]: "8"
+            - generic [ref=e204]:
+              - paragraph [ref=e205]: 五一档新片预售火热
+              - generic [ref=e206]:
+                - generic [ref=e207]: 百度
+                - generic [ref=e208]: undefined 热度
+            - button "开始写作" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]: "9"
+            - generic [ref=e212]:
+              - paragraph [ref=e213]: 中国军号：日本出兵都是作死
+              - generic [ref=e214]:
+                - generic [ref=e215]: 百度
+                - generic [ref=e216]: undefined 热度
+            - button "开始写作" [ref=e217]
+          - generic [ref=e218]:
+            - generic [ref=e219]: "10"
+            - generic [ref=e220]:
+              - paragraph [ref=e221]: 榴莲价格大降
+              - generic [ref=e222]:
+                - generic [ref=e223]: 百度
+                - generic [ref=e224]: undefined 热度
+            - button "开始写作" [ref=e225]
+          - generic [ref=e226]:
+            - generic [ref=e227]: "11"
+            - generic [ref=e228]:
+              - paragraph [ref=e229]: 《代号：神不言》首曝PV&实机技术演示｜心动，这次来点真的
+              - generic [ref=e230]:
+                - generic [ref=e231]: B站
+                - generic [ref=e232]: undefined 热度
+            - button "开始写作" [ref=e233]
+          - generic [ref=e234]:
+            - generic [ref=e235]: "12"
+            - generic [ref=e236]:
+              - paragraph [ref=e237]: 伊朗：将以前所未有的军事行动回应美
+              - generic [ref=e238]:
+                - generic [ref=e239]: 百度
+                - generic [ref=e240]: undefined 热度
+            - button "开始写作" [ref=e241]
+          - generic [ref=e242]:
+            - generic [ref=e243]: "13"
+            - generic [ref=e244]:
+              - paragraph [ref=e245]: 中国军号：日本打不起“长期战争”
+              - generic [ref=e246]:
+                - generic [ref=e247]: 头条
+                - generic [ref=e248]: undefined 热度
+            - button "开始写作" [ref=e249]
+          - generic [ref=e250]:
+            - generic [ref=e251]: "14"
+            - generic [ref=e252]:
+              - paragraph [ref=e253]: 96岁奶奶10年还2077万 最新回应
+              - generic [ref=e254]:
+                - generic [ref=e255]: 百度
+                - generic [ref=e256]: undefined 热度
+            - button "开始写作" [ref=e257]
+          - generic [ref=e258]:
+            - generic [ref=e259]: "15"
+            - generic [ref=e260]:
+              - paragraph [ref=e261]: 雅迪、爱玛、台铃、九号等被约谈
+              - generic [ref=e262]:
+                - generic [ref=e263]: 百度
+                - generic [ref=e264]: undefined 热度
+            - button "开始写作" [ref=e265]
+          - generic [ref=e266]:
+            - generic [ref=e267]: "16"
+            - generic [ref=e268]:
+              - paragraph [ref=e269]: 减肥吃全麦面包的人天塌了
+              - generic [ref=e270]:
+                - generic [ref=e271]: 百度
+                - generic [ref=e272]: undefined 热度
+            - button "开始写作" [ref=e273]
+          - generic [ref=e274]:
+            - generic [ref=e275]: "17"
+            - generic [ref=e276]:
+              - paragraph [ref=e277]: AGI 离我们还有多远？
+              - generic [ref=e278]:
+                - generic [ref=e279]: 知乎
+                - generic [ref=e280]: undefined 热度
+            - button "开始写作" [ref=e281]
+          - generic [ref=e282]:
+            - generic [ref=e283]: "18"
+            - generic [ref=e284]:
+              - paragraph [ref=e285]: 霸王茶姬奶茶中喝出水银？官方通报
+              - generic [ref=e286]:
+                - generic [ref=e287]: 百度
+                - generic [ref=e288]: undefined 热度
+            - button "开始写作" [ref=e289]
+          - generic [ref=e290]:
+            - generic [ref=e291]: "19"
+            - generic [ref=e292]:
+              - paragraph [ref=e293]: “深圳灵活就业社保被停保”不实
+              - generic [ref=e294]:
+                - generic [ref=e295]: 百度
+                - generic [ref=e296]: undefined 热度
+            - button "开始写作" [ref=e297]
+          - generic [ref=e298]:
+            - generic [ref=e299]: "20"
+            - generic [ref=e300]:
+              - paragraph [ref=e301]: 孙杨工作室回应“私生子传闻”
+              - generic [ref=e302]:
+                - generic [ref=e303]: 百度
+                - generic [ref=e304]: undefined 热度
+            - button "开始写作" [ref=e305]
+          - generic [ref=e306]:
+            - generic [ref=e307]: "21"
+            - generic [ref=e308]:
+              - paragraph [ref=e309]: 身份证照片千万不要直接发
+              - generic [ref=e310]:
+                - generic [ref=e311]: 百度
+                - generic [ref=e312]: undefined 热度
+            - button "开始写作" [ref=e313]
+          - generic [ref=e314]:
+            - generic [ref=e315]: "22"
+            - generic [ref=e316]:
+              - paragraph [ref=e317]: 阿姨买肉误输79万多随即取消支付
+              - generic [ref=e318]:
+                - generic [ref=e319]: 头条
+                - generic [ref=e320]: undefined 热度
+            - button "开始写作" [ref=e321]
+          - generic [ref=e322]:
+            - generic [ref=e323]: "23"
+            - generic [ref=e324]:
+              - paragraph [ref=e325]: 男子看错一个字转错100万元
+              - generic [ref=e326]:
+                - generic [ref=e327]: 百度
+                - generic [ref=e328]: undefined 热度
+            - button "开始写作" [ref=e329]
+          - generic [ref=e330]:
+            - generic [ref=e331]: "24"
+            - generic [ref=e332]:
+              - paragraph [ref=e333]: 赵心童vs墨菲
+              - generic [ref=e334]:
+                - generic [ref=e335]: 百度
+                - generic [ref=e336]: undefined 热度
+            - button "开始写作" [ref=e337]
+          - generic [ref=e338]:
+            - generic [ref=e339]: "25"
+            - generic [ref=e340]:
+              - paragraph [ref=e341]: 96年女生远洋货轮当大副 月入6.8万
+              - generic [ref=e342]:
+                - generic [ref=e343]: 百度
+                - generic [ref=e344]: undefined 热度
+            - button "开始写作" [ref=e345]
+          - generic [ref=e346]:
+            - generic [ref=e347]: "26"
+            - generic [ref=e348]:
+              - paragraph [ref=e349]: 订单已排到2030年！硬核国产爆单
+              - generic [ref=e350]:
+                - generic [ref=e351]: 百度
+                - generic [ref=e352]: undefined 热度
+            - button "开始写作" [ref=e353]
+          - generic [ref=e354]:
+            - generic [ref=e355]: "27"
+            - generic [ref=e356]:
+              - paragraph [ref=e357]: 多模态 AI 的未来发展方向
+              - generic [ref=e358]:
+                - generic [ref=e359]: 知乎
+                - generic [ref=e360]: undefined 热度
+            - button "开始写作" [ref=e361]
+          - generic [ref=e362]:
+            - generic [ref=e363]: "28"
+            - generic [ref=e364]:
+              - paragraph [ref=e365]: 为什么说 AI Agent 是下一个风口？
+              - generic [ref=e366]:
+                - generic [ref=e367]: 知乎
+                - generic [ref=e368]: undefined 热度
+            - button "开始写作" [ref=e369]
+          - generic [ref=e370]:
+            - generic [ref=e371]: "29"
+            - generic [ref=e372]:
+              - paragraph [ref=e373]: 王毅：不能任由谁拳头硬谁说了算
+              - generic [ref=e374]:
+                - generic [ref=e375]: 百度
+                - generic [ref=e376]: undefined 热度
+            - button "开始写作" [ref=e377]
+          - generic [ref=e378]:
+            - generic [ref=e379]: "30"
+            - generic [ref=e380]:
+              - paragraph [ref=e381]: 如何看待开源模型与闭源模型的竞争？
+              - generic [ref=e382]:
+                - generic [ref=e383]: 知乎
+                - generic [ref=e384]: undefined 热度
+            - button "开始写作" [ref=e385]
+        - generic [ref=e386]: 已加载 30 条热点

@@ -1,0 +1,210 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+    - navigation [ref=e7]:
+      - generic [ref=e8]:
+        - paragraph [ref=e9]: 创作
+        - generic [ref=e10]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: "#/"
+            - img [ref=e12]
+          - link [ref=e17] [cursor=pointer]:
+            - /url: "#/hot"
+            - img [ref=e18]
+          - link [ref=e20] [cursor=pointer]:
+            - /url: "#/write"
+            - img [ref=e21]
+          - link [ref=e23] [cursor=pointer]:
+            - /url: "#/editor"
+            - img [ref=e24]
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: 管理
+        - generic [ref=e29]:
+          - link [ref=e30] [cursor=pointer]:
+            - /url: "#/articles"
+            - img [ref=e31]
+          - link [ref=e33] [cursor=pointer]:
+            - /url: "#/models"
+            - img [ref=e34]
+          - link [ref=e37] [cursor=pointer]:
+            - /url: "#/platforms"
+            - img [ref=e38]
+          - link [ref=e41] [cursor=pointer]:
+            - /url: "#/gallery"
+            - img [ref=e42]
+          - link [ref=e46] [cursor=pointer]:
+            - /url: "#/lyrics"
+            - img [ref=e47]
+          - link [ref=e49] [cursor=pointer]:
+            - /url: "#/music"
+            - img [ref=e50]
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: 配置
+        - generic [ref=e56]:
+          - link [ref=e57] [cursor=pointer]:
+            - /url: "#/article-types"
+            - img [ref=e58]
+          - link [ref=e62] [cursor=pointer]:
+            - /url: "#/styles"
+            - img [ref=e63]
+          - link [ref=e69] [cursor=pointer]:
+            - /url: "#/skills"
+            - img [ref=e70]
+          - link [ref=e72] [cursor=pointer]:
+            - /url: "#/prompts"
+            - img [ref=e73]
+          - link [ref=e75] [cursor=pointer]:
+            - /url: "#/code-manage"
+            - img [ref=e76]
+          - link [ref=e80] [cursor=pointer]:
+            - /url: "#/pipelines"
+            - img [ref=e81]
+          - link [ref=e85] [cursor=pointer]:
+            - /url: "#/injections"
+            - img [ref=e86]
+          - link [ref=e90] [cursor=pointer]:
+            - /url: "#/wechat-accounts"
+            - img [ref=e91]
+          - link [ref=e94] [cursor=pointer]:
+            - /url: "#/stats"
+            - img [ref=e95]
+    - generic [ref=e98]:
+      - button "切换暗色模式" [ref=e99]:
+        - img [ref=e100]
+      - generic [ref=e106]:
+        - button "切换主题色" [ref=e107] [cursor=pointer]
+        - generic:
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+  - main [ref=e109]:
+    - generic [ref=e111]:
+      - generic [ref=e112]:
+        - img [ref=e113]
+        - heading "模型管理" [level=1] [ref=e116]
+      - generic [ref=e117]:
+        - paragraph [ref=e118]: 快速添加常用模型：
+        - generic [ref=e119]:
+          - button "Claude Sonnet Anthropic" [ref=e120]:
+            - img [ref=e121]
+            - generic [ref=e129]:
+              - paragraph [ref=e130]: Claude Sonnet
+              - paragraph [ref=e131]: Anthropic
+          - button "Claude Opus Anthropic" [ref=e132]:
+            - img [ref=e133]
+            - generic [ref=e136]:
+              - paragraph [ref=e137]: Claude Opus
+              - paragraph [ref=e138]: Anthropic
+          - button "GPT-4o OpenAI" [ref=e139]:
+            - img [ref=e140]
+            - generic [ref=e143]:
+              - paragraph [ref=e144]: GPT-4o
+              - paragraph [ref=e145]: OpenAI
+          - button "DeepSeek V3 自定义 API" [ref=e146]:
+            - img [ref=e147]
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: DeepSeek V3
+              - paragraph [ref=e152]: 自定义 API
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - heading "文本模型" [level=2] [ref=e155]
+          - button "新增模型" [ref=e156]:
+            - img [ref=e157]
+            - text: 新增模型
+        - table [ref=e158]:
+          - rowgroup [ref=e159]:
+            - row "名称 提供商 模型名 输入价格 输出价格 状态 操作" [ref=e160]:
+              - columnheader "名称" [ref=e161]
+              - columnheader "提供商" [ref=e162]
+              - columnheader "模型名" [ref=e163]
+              - columnheader "输入价格" [ref=e164]
+              - columnheader "输出价格" [ref=e165]
+              - columnheader "状态" [ref=e166]
+              - columnheader "操作" [ref=e167]
+          - rowgroup [ref=e168]:
+            - row "暂无模型，请通过上方「快速添加」或「新增模型」添加" [ref=e169]:
+              - cell "暂无模型，请通过上方「快速添加」或「新增模型」添加" [ref=e170]:
+                - img [ref=e171]
+                - paragraph [ref=e174]: 暂无模型，请通过上方「快速添加」或「新增模型」添加
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - heading "图片模型" [level=2] [ref=e177]
+          - button "新增模型" [ref=e178]:
+            - img [ref=e179]
+            - text: 新增模型
+        - generic [ref=e180]:
+          - paragraph [ref=e181]: 快速添加常用图片模型：
+          - generic [ref=e182]:
+            - button "MiniMax MiniMax API" [ref=e183]:
+              - img [ref=e184]
+              - generic [ref=e188]:
+                - paragraph [ref=e189]: MiniMax
+                - paragraph [ref=e190]: MiniMax API
+            - button "DALL-E 3 DALL-E API" [ref=e191]:
+              - img [ref=e192]
+              - generic [ref=e198]:
+                - paragraph [ref=e199]: DALL-E 3
+                - paragraph [ref=e200]: DALL-E API
+            - button "Stable Diffusion Stability AI" [ref=e201]:
+              - img [ref=e202]
+              - generic [ref=e206]:
+                - paragraph [ref=e207]: Stable Diffusion
+                - paragraph [ref=e208]: Stability AI
+        - table [ref=e209]:
+          - rowgroup [ref=e210]:
+            - row "名称 提供商 模型名 默认尺寸 价格/张 状态 操作" [ref=e211]:
+              - columnheader "名称" [ref=e212]
+              - columnheader "提供商" [ref=e213]
+              - columnheader "模型名" [ref=e214]
+              - columnheader "默认尺寸" [ref=e215]
+              - columnheader "价格/张" [ref=e216]
+              - columnheader "状态" [ref=e217]
+              - columnheader "操作" [ref=e218]
+          - rowgroup [ref=e219]:
+            - row "暂无图片模型，请通过上方「快速添加」或「新增图片模型」添加" [ref=e220]:
+              - cell "暂无图片模型，请通过上方「快速添加」或「新增图片模型」添加" [ref=e221]:
+                - img [ref=e222]
+                - paragraph [ref=e226]: 暂无图片模型，请通过上方「快速添加」或「新增图片模型」添加
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - heading "创意生成模型" [level=2] [ref=e229]
+          - button "新增模型" [ref=e230]:
+            - img [ref=e231]
+            - text: 新增模型
+        - generic [ref=e232]:
+          - paragraph [ref=e233]: 快速添加常用创意模型：
+          - generic [ref=e234]:
+            - button "MiniMax 歌词 歌词生成 API" [ref=e235]:
+              - img [ref=e236]
+              - generic [ref=e241]:
+                - paragraph [ref=e242]: MiniMax 歌词
+                - paragraph [ref=e243]: 歌词生成 API
+            - button "MiniMax 音乐 音乐生成 API" [ref=e244]:
+              - img [ref=e245]
+              - generic [ref=e249]:
+                - paragraph [ref=e250]: MiniMax 音乐
+                - paragraph [ref=e251]: 音乐生成 API
+        - table [ref=e252]:
+          - rowgroup [ref=e253]:
+            - row "名称 类型 模型名 提供商 状态 操作" [ref=e254]:
+              - columnheader "名称" [ref=e255]
+              - columnheader "类型" [ref=e256]
+              - columnheader "模型名" [ref=e257]
+              - columnheader "提供商" [ref=e258]
+              - columnheader "状态" [ref=e259]
+              - columnheader "操作" [ref=e260]
+          - rowgroup [ref=e261]:
+            - row "暂无创意模型，请通过上方「快速添加」或「新增创意模型」添加" [ref=e262]:
+              - cell "暂无创意模型，请通过上方「快速添加」或「新增创意模型」添加" [ref=e263]:
+                - img [ref=e264]
+                - paragraph [ref=e268]: 暂无创意模型，请通过上方「快速添加」或「新增创意模型」添加

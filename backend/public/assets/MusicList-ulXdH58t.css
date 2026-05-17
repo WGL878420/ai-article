@@ -1,0 +1,9 @@
+
+.slide-up-enter-active[data-v-990c6da2],
+.slide-up-leave-active[data-v-990c6da2] {
+  transition: transform 0.3s ease;
+}
+.slide-up-enter-from[data-v-990c6da2],
+.slide-up-leave-to[data-v-990c6da2] {
+  transform: translateY(100%);
+}

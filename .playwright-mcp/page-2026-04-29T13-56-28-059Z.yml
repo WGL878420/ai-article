@@ -1,0 +1,102 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+    - navigation [ref=e7]:
+      - generic [ref=e8]:
+        - paragraph [ref=e9]: 创作
+        - generic [ref=e10]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: /
+            - img [ref=e12]
+          - link [ref=e17] [cursor=pointer]:
+            - /url: /hot
+            - img [ref=e18]
+          - link [ref=e20] [cursor=pointer]:
+            - /url: /write
+            - img [ref=e21]
+          - link [ref=e23] [cursor=pointer]:
+            - /url: /editor
+            - img [ref=e24]
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: 管理
+        - generic [ref=e29]:
+          - link [ref=e30] [cursor=pointer]:
+            - /url: /articles
+            - img [ref=e31]
+          - link [ref=e33] [cursor=pointer]:
+            - /url: /models
+            - img [ref=e34]
+          - link [ref=e37] [cursor=pointer]:
+            - /url: /platforms
+            - img [ref=e38]
+          - link [ref=e41] [cursor=pointer]:
+            - /url: /gallery
+            - img [ref=e42]
+          - link [ref=e46] [cursor=pointer]:
+            - /url: /lyrics
+            - img [ref=e47]
+          - link [ref=e49] [cursor=pointer]:
+            - /url: /music
+            - img [ref=e50]
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: 配置
+        - generic [ref=e56]:
+          - link [ref=e57] [cursor=pointer]:
+            - /url: /article-types
+            - img [ref=e58]
+          - link [ref=e62] [cursor=pointer]:
+            - /url: /styles
+            - img [ref=e63]
+          - link [ref=e69] [cursor=pointer]:
+            - /url: /prompts
+            - img [ref=e70]
+          - link [ref=e72] [cursor=pointer]:
+            - /url: /wechat-accounts
+            - img [ref=e73]
+          - link [ref=e76] [cursor=pointer]:
+            - /url: /stats
+            - img [ref=e77]
+    - generic [ref=e80]:
+      - generic "扩展未安装" [ref=e81]:
+        - img [ref=e82]
+      - button "切换暗色模式" [ref=e85]:
+        - img [ref=e86]
+      - generic [ref=e92]:
+        - button "indigo" [ref=e93]
+        - button "blue" [ref=e94]
+        - button "teal" [ref=e95]
+        - button "emerald" [ref=e96]
+        - button "rose" [ref=e97]
+        - button "violet" [ref=e98]
+  - generic [ref=e99]:
+    - generic [ref=e100]:
+      - img [ref=e101]
+      - generic [ref=e103]:
+        - text: 发布功能需要安装 Chrome 扩展。前往
+        - code [ref=e104]: chrome://extensions
+        - text: → 开启「开发者模式」→ 「加载已解压的扩展程序」→ 选择
+        - code [ref=e105]: chrome-extension/dist/
+        - text: 目录
+    - main [ref=e106]:
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - img [ref=e111]
+            - heading "热点广场" [level=1] [ref=e113]
+          - generic [ref=e114]:
+            - generic [ref=e115]: "自动刷新: 30s"
+            - button "暂停" [ref=e116]
+            - button "立即刷新" [ref=e117]
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - button "全部" [ref=e120] [cursor=pointer]
+            - button "微博" [ref=e121] [cursor=pointer]
+            - button "百度" [ref=e122] [cursor=pointer]
+            - button "头条" [ref=e123] [cursor=pointer]
+            - button "B站" [ref=e124] [cursor=pointer]
+            - button "掘金" [ref=e125] [cursor=pointer]
+            - button "CSDN" [ref=e126] [cursor=pointer]
+            - button "知乎" [ref=e127] [cursor=pointer]
+          - textbox "搜索热点..." [ref=e128]
+        - generic [ref=e135]: 已加载 0 条热点

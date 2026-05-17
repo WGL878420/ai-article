@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+coverage/
+.vscode/
+.idea/
+*.swp
+*.swo
+.turbo/
+temp/
+tmp/
+out/
+release/
+
+# mptext API key
+.mptext-key
+
+# License system — private key MUST NOT be committed
+private_key.pem
+license.lic
+*.lic

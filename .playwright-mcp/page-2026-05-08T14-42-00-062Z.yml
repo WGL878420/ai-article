@@ -1,0 +1,134 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic "点击切换菜单" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]: AI
+    - navigation [ref=e7]:
+      - generic [ref=e8]:
+        - paragraph [ref=e9]: 创作
+        - generic [ref=e10]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: "#/"
+            - img [ref=e12]
+          - link [ref=e17] [cursor=pointer]:
+            - /url: "#/hot"
+            - img [ref=e18]
+          - link [ref=e20] [cursor=pointer]:
+            - /url: "#/write"
+            - img [ref=e21]
+          - link [ref=e23] [cursor=pointer]:
+            - /url: "#/editor"
+            - img [ref=e24]
+      - generic [ref=e27]:
+        - paragraph [ref=e28]: 管理
+        - generic [ref=e29]:
+          - link [ref=e30] [cursor=pointer]:
+            - /url: "#/articles"
+            - img [ref=e31]
+          - link [ref=e33] [cursor=pointer]:
+            - /url: "#/models"
+            - img [ref=e34]
+          - link [ref=e37] [cursor=pointer]:
+            - /url: "#/platforms"
+            - img [ref=e38]
+          - link [ref=e41] [cursor=pointer]:
+            - /url: "#/gallery"
+            - img [ref=e42]
+          - link [ref=e46] [cursor=pointer]:
+            - /url: "#/lyrics"
+            - img [ref=e47]
+          - link [ref=e49] [cursor=pointer]:
+            - /url: "#/music"
+            - img [ref=e50]
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: 配置
+        - generic [ref=e56]:
+          - link [ref=e57] [cursor=pointer]:
+            - /url: "#/article-types"
+            - img [ref=e58]
+          - link [ref=e62] [cursor=pointer]:
+            - /url: "#/styles"
+            - img [ref=e63]
+          - link [ref=e69] [cursor=pointer]:
+            - /url: "#/skills"
+            - img [ref=e70]
+          - link [ref=e72] [cursor=pointer]:
+            - /url: "#/prompts"
+            - img [ref=e73]
+          - link [ref=e75] [cursor=pointer]:
+            - /url: "#/code-manage"
+            - img [ref=e76]
+          - link [ref=e80] [cursor=pointer]:
+            - /url: "#/pipelines"
+            - img [ref=e81]
+          - link [ref=e85] [cursor=pointer]:
+            - /url: "#/injections"
+            - img [ref=e86]
+          - link [ref=e90] [cursor=pointer]:
+            - /url: "#/wechat-accounts"
+            - img [ref=e91]
+          - link [ref=e94] [cursor=pointer]:
+            - /url: "#/stats"
+            - img [ref=e95]
+    - generic [ref=e98]:
+      - button "切换暗色模式" [ref=e99]:
+        - img [ref=e100]
+      - generic [ref=e106]:
+        - button "切换主题色" [ref=e107] [cursor=pointer]
+        - generic:
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+          - button
+  - main [ref=e109]:
+    - generic [ref=e111]:
+      - generic [ref=e112]:
+        - generic [ref=e164]:
+          - img [ref=e166]
+          - heading "AI 智能写作" [level=2] [ref=e169]
+          - paragraph [ref=e170]: 从热点发现到文章发布，一条流水线走完
+          - button "开始写作 →" [ref=e171]:
+            - text: 开始写作
+            - generic [ref=e172]: →
+        - generic [ref=e124]:
+          - button [ref=e125]
+          - button [ref=e126]
+          - button [ref=e127]
+        - button "AI 生成背景图" [ref=e128]:
+          - img [ref=e129]
+          - text: AI 生成背景图
+      - generic [ref=e133]:
+        - generic [ref=e134]:
+          - paragraph [ref=e135]: 总文章数
+          - paragraph [ref=e136]: "0"
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: 今日生成
+          - paragraph [ref=e139]: "0"
+        - generic [ref=e140]:
+          - paragraph [ref=e141]: 发布成功率
+          - paragraph [ref=e142]: 0%
+        - generic [ref=e143]:
+          - button "AI 智能写作" [ref=e144]:
+            - img [ref=e145]
+            - text: AI 智能写作
+          - button "文章编辑器" [ref=e147]:
+            - img [ref=e148]
+            - text: 文章编辑器
+          - button "热点广场" [ref=e151]:
+            - img [ref=e152]
+            - text: 热点广场
+      - generic [ref=e154]:
+        - generic [ref=e155]:
+          - heading "最近文章" [level=2] [ref=e156]
+          - link "查看全部 →" [ref=e157] [cursor=pointer]:
+            - /url: "#/articles"
+        - generic [ref=e158]:
+          - img [ref=e159]
+          - paragraph [ref=e162]: 还没有文章，开始创作你的第一篇吧
